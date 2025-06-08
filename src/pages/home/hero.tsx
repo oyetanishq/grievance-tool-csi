@@ -3,7 +3,7 @@ import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 
 export default function Hero() {
 	return (
-		<div className="relative w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] top-24">
+		<div className="relative w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] mt-24">
 			<div aria-hidden="true" className="absolute inset-x-0 -top-40  transform-gpu overflow-hidden blur-3xl sm:-top-80">
 				<div
 					style={{
