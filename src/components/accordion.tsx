@@ -5,11 +5,9 @@ export interface Question {
 	answer: string;
 }
 
-export interface SingleQuestionProps extends Question {
-	isLast: boolean;
-}
+export interface SingleQuestionProps extends Question {}
 
-export function SingleQuestion({ question, answer, isLast }: SingleQuestionProps) {
+export function SingleQuestion({ question, answer }: SingleQuestionProps) {
 	const [isOpen, setIsOpen] = useState(false);
 
 	return (
@@ -42,12 +40,12 @@ export default function Accordion({ questions }: AccordionProps) {
 		<section className="flex flex-col md:flex-row gap-4 md:gap-[3rem] w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] mt-12 z-20">
 			<div className="flex flex-col md:w-1/2 border-t border-blue-800">
 				{firstHalf.map((item, idx) => (
-					<SingleQuestion key={idx} isLast={idx === firstHalf.length - 1} question={item.question} answer={item.answer} />
+					<SingleQuestion key={idx} question={item.question} answer={item.answer} />
 				))}
 			</div>
 			<div className="flex flex-col md:w-1/2 md:border-t md:border-blue-800 -mt-3 md:mt-0">
 				{secondHalf.map((item, idx) => (
-					<SingleQuestion key={idx} isLast={idx === secondHalf.length - 1} question={item.question} answer={item.answer} />
+					<SingleQuestion key={idx} question={item.question} answer={item.answer} />
 				))}
 			</div>
 		</section>
