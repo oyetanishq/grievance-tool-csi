@@ -1,9 +1,9 @@
 import Accordion from "@/components/accordion";
-import type { SingleQuestionProps } from "@/components/accordion";
+import type { Question } from "@/components/accordion";
 import Header from "@/components/header";
 import Hero from "@/pages/home/hero";
 
-const data: SingleQuestionProps[] = [
+const data: Question[] = [
 	{
 		question: "What is Material Tailwind?",
 		answer: "Material Tailwind is a framework that enhances Tailwind CSS with additional styles and components.",

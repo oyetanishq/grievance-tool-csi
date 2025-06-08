@@ -14,7 +14,7 @@ export default function Hero() {
 				/>
 			</div>
 			<GridWrapper>
-				<div className="w-full flex flex-col gap-3 justify-center items-start px-3 py-10 sm:px-6 sm:py-14">
+				<div className="w-full flex flex-col gap-3 justify-center items-start px-3 py-10 sm:px-6 sm:py-14 z-50">
 					<div className="px-2 py-1 border-2 border-blue-900 text-blue-900 rounded-full font-semibold text-xs sm:text-sm hover:-skew-2 duration-300 cursor-pointer">
 						FAQs
 					</div>
@@ -25,7 +25,7 @@ export default function Hero() {
 					</div>
 				</div>
 			</GridWrapper>
-			<div aria-hidden="true" className="absolute inset-x-0 z-10 transform-gpu overflow-hidden blur-3xl top-1/2">
+			<div aria-hidden="true" className="absolute inset-x-0 transform-gpu overflow-hidden blur-3xl top-1/2">
 				<div
 					style={{
 						clipPath:
