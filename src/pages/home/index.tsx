@@ -2,6 +2,7 @@ import Accordion from "@/components/accordion";
 import type { Question } from "@/components/accordion";
 import Header from "@/components/header";
 import Hero from "@/pages/home/hero";
+import Contact from "@/pages/home/contact";
 
 const data: Question[] = [
 	{
@@ -44,7 +45,9 @@ export default function Example() {
 			<div className="h-1.5 w-full bg-blue-900"></div>
 			<Header />
 			<Hero />
-			<Accordion questions={data} />
+			<Accordion questions={data} classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] mt-12" />
+			<Contact classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] mt-12" />
+			<div className="h-32 w-full bg-blue-900"></div>
 		</div>
 	);
 }

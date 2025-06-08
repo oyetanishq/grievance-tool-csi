@@ -1,0 +1,90 @@
+import GridWrapper from "@/components/grid-wrapper";
+
+interface ContactProps {
+	classNames?: string;
+}
+
+export default function Contact({ classNames }: ContactProps) {
+	return (
+		<section className={`flex flex-col justify-start items-center ${classNames}`}>
+			<h1 className="text-blue-900 font-semibold text-[clamp(1.5rem,3vw+1rem,3rem)] translate-y-7 italic">Want to tell something?</h1>
+
+			<GridWrapper>
+				<div className="w-full flex flex-col gap-4 md:gap-0 md:flex-row justify-around items-center py-4 md:py-10 mt-6">
+					<div className="md:max-w-56">
+						<h1 className="text-blue-900 text-xl">Have questions about purchasing?</h1>
+						<h6 className="mt-1 md:mt-7 px-1.5 rounded-sm w-fit text-gray-700 bg-purple-200/65">sales@somthing.com</h6>
+					</div>
+					<div className="md:max-w-56">
+						<h1 className="text-blue-900 text-xl">Have questions about purchasing?</h1>
+						<h6 className="mt-1 md:mt-7 px-1.5 rounded-sm w-fit text-gray-700 bg-purple-200/65">sales@somthing.com</h6>
+					</div>
+					<div className="md:max-w-56">
+						<h1 className="text-blue-900 text-xl">Have questions about purchasing?</h1>
+						<h6 className="mt-1 md:mt-7 px-1.5 rounded-sm w-fit text-gray-700 bg-purple-200/65">sales@somthing.com</h6>
+					</div>
+				</div>
+			</GridWrapper>
+
+			<form className="w-full flex justify-center min-h-[40rem]">
+				<div className="max-w-screen-xl m-0 sm:m-10 sm:rounded-lg flex justify-around flex-1">
+					<div className="w-full lg:w-1/2 xl:w-5/12">
+						<div className="flex flex-col items-center w-full">
+							<h1 className="italic text-blue-900 font-extralight text-4xl -tracking-wider mt-8 md:mt-0">Send a request</h1>
+							<div className="flex flex-col md:flex-row md:w-full md:justify-between md:gap-5 w-full mt-5 md:mt-10">
+								<input
+									className="w-full px-2 py-1 font-medium border-b border-blue-800 text-sm outline-none placeholder:italic h-12"
+									type="text"
+									placeholder="First name"
+								/>
+								<input
+									className="w-full px-2 py-1 font-medium border-b border-blue-800 text-sm outline-none placeholder:italic h-12 mt-4 md:mt-0"
+									type="text"
+									placeholder="Last name"
+								/>
+							</div>
+							<input
+								className="w-full px-2 py-1 font-medium border-b border-blue-800 text-sm outline-none placeholder:italic h-12 mt-4"
+								type="email"
+								placeholder="Email"
+							/>
+							<input
+								className="w-full px-2 py-1 font-medium border-b border-blue-800 text-sm outline-none placeholder:italic h-12 mt-4"
+								type="number"
+								placeholder="Phone no"
+							/>
+							<textarea
+								className="w-full h-44 mt-5 border-b px-2 py-1 font-medium border-blue-800 text-sm outline-none placeholder:italic"
+								placeholder="Problem brief"
+							></textarea>
+							<button
+								className="self-end rounded-4xl px-12 py-2 text-blue-900 bg-blue-50 mt-6 duration-300 cursor-pointer hover:shadow"
+								type="submit"
+							>
+								Send
+							</button>
+							<p className="mt-6 text-xs text-gray-600 text-center">
+								I agree to csi's
+								<a href="#" className="border-b border-gray-500 border-dotted">
+									{" "}
+									Terms of Service{" "}
+								</a>
+								and its
+								<a href="#" className="border-b border-gray-500 border-dotted">
+									{" "}
+									Privacy Policy{" "}
+								</a>
+							</p>
+						</div>
+					</div>
+					<div className="flex-1 text-center hidden lg:flex max-w-md">
+						<img
+							src="https://longfellowsgreenhouses.com/wp-content/uploads/cache/2020/03/bigstock-Nature-Of-Green-Leaves-Green-340757713/285706720.jpg"
+							className="object-cover bg-center bg-no-repeat rounded-t-4xl opacity-75 h-full"
+						></img>
+					</div>
+				</div>
+			</form>
+		</section>
+	);
+}
