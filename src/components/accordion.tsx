@@ -30,15 +30,16 @@ export function SingleQuestion({ question, answer }: SingleQuestionProps) {
 export interface AccordionProps {
 	questions: Question[];
 	classNames?: string;
+	id?: string;
 }
 
-export default function Accordion({ questions, classNames }: AccordionProps) {
+export default function Accordion({ questions, classNames, id }: AccordionProps) {
 	const half = Math.ceil(questions.length / 2);
 	const firstHalf = questions.slice(0, half);
 	const secondHalf = questions.slice(half);
 
 	return (
-		<section className={`flex flex-col md:flex-row gap-4 md:gap-[3rem] z-20 ${classNames}`}>
+		<section className={`flex flex-col md:flex-row gap-4 md:gap-[3rem] z-20 ${classNames}`} id={id}>
 			<div className="flex flex-col md:w-1/2 border-t border-blue-800">
 				{firstHalf.map((item, idx) => (
 					<SingleQuestion key={idx} question={item.question} answer={item.answer} />

@@ -3,10 +3,10 @@ import { Dialog, DialogPanel } from "@headlessui/react";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
 
 const navigation = [
-	{ name: "Product", href: "/" },
-	{ name: "Features", href: "/" },
-	{ name: "Marketplace", href: "/" },
-	{ name: "Company", href: "/" },
+	{ name: "Home", href: "/" },
+	{ name: "Faqs", href: "#faqs" },
+	{ name: "Contact Us", href: "#contact" },
+	{ name: "Out Mission", href: "/" },
 ];
 
 export default function Header() {
