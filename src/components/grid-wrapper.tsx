@@ -8,8 +8,8 @@ export default function GridWrapper({ children }: { children: ReactNode }) {
 				className="absolute inset-0 z-0 pointer-events-none"
 				style={{
 					backgroundImage: `
-                        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px)
+                        linear-gradient(to right, rgba(83,53,18,0.5) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(83,53,18,0.5) 1px, transparent 1px)
                     `,
 					backgroundSize: "12px 12px",
 				}}
@@ -20,3 +20,5 @@ export default function GridWrapper({ children }: { children: ReactNode }) {
 		</div>
 	);
 }
+
+//rgb(83,53,18)

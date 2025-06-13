@@ -42,14 +42,14 @@ const data: Question[] = [
 
 export default function Home() {
 	return (
-		<div className="min-h-dvh bg-white flex flex-col justify-start items-center relative">
-			<div className="h-1.5 w-full bg-blue-900"></div>
+		<div className="min-h-dvh bg-[#121212] flex flex-col justify-start items-center relative">
+			<div className="h-1.5 w-full bg-[#50310d]"></div>
 			<Header />
 			<Contact classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] my-12" />
 			<Hero />
 			<Accordion questions={data} classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] mt-12" id="faqs" />
 			<Emails />
-			<div className="h-24 w-full bg-blue-900 flex justify-center items-center">
+			<div className="h-16 w-full bg-[#50310d] flex justify-center items-center">
 				<p className="text-gray-100 text-xs sm:text-sm">Copyright © 2025 All rights reserved</p>
 			</div>
 		</div>
