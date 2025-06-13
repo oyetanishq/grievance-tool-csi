@@ -3,6 +3,7 @@ import type { Question } from "@/components/accordion";
 import Header from "@/components/header";
 import Hero from "@/pages/home/hero";
 import Contact from "@/pages/home/contact";
+import Emails from "./emails";
 
 const data: Question[] = [
 	{
@@ -44,9 +45,10 @@ export default function Home() {
 		<div className="min-h-dvh bg-white flex flex-col justify-start items-center relative">
 			<div className="h-1.5 w-full bg-blue-900"></div>
 			<Header />
+			<Contact classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] my-12" />
 			<Hero />
 			<Accordion questions={data} classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] mt-12" id="faqs" />
-			<Contact classNames="w-[calc(100%-3rem)] sm:w-[calc(100%-6rem)] my-12" />
+			<Emails />
 			<div className="h-24 w-full bg-blue-900 flex justify-center items-center">
 				<p className="text-gray-100 text-xs sm:text-sm">Copyright © 2025 All rights reserved</p>
 			</div>

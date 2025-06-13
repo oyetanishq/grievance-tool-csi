@@ -6,7 +6,6 @@ const navigation = [
 	{ name: "Home", href: "/" },
 	{ name: "Faqs", href: "#faqs" },
 	{ name: "Contact Us", href: "#contact" },
-	{ name: "Out Mission", href: "/" },
 ];
 
 export default function Header() {

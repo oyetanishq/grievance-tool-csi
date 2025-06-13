@@ -1,9 +1,8 @@
 import GridWrapper from "@/components/grid-wrapper";
-import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 
 export default function Hero() {
 	return (
-		<div className="relative w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] mt-24">
+		<div className="relative w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] my-12">
 			<div aria-hidden="true" className="absolute inset-x-0 -top-40  transform-gpu overflow-hidden blur-3xl sm:-top-80">
 				<div
 					style={{
@@ -19,10 +18,6 @@ export default function Hero() {
 						FAQs
 					</div>
 					<h1 className="text-blue-900 font-semibold text-[clamp(2rem,3vw+1rem,3.75rem)]">What can we help you find?</h1>
-					<div className="max-w-52 sm:max-w-64 md:max-w-72 h-10 w-full flex justify-start items-center px-2 py-1 border-2 border-blue-900 text-blue-900 rounded-full font-semibold text-xs sm:text-sm">
-						<MagnifyingGlassIcon className="size-5 stroke-2" />
-						<input type="text" className="flex-1 h-full pl-1 outline-none" placeholder="Search" />
-					</div>
 				</div>
 			</GridWrapper>
 			<div aria-hidden="true" className="absolute inset-x-0 transform-gpu overflow-hidden blur-3xl top-1/2">
